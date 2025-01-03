@@ -26,7 +26,7 @@
 <b><br>Project name:</b>             Scene Text Recognition in Device (STRIDE)</br>
 <b><br> Duration:</b>                Jan 2022 to 2024 Feb </br>
 <b><br>Team Size:</b>                12 </br>
-<b><br>Technology/Tool:</b>          Android 9.0 to Android 10.0, java, Android Studio, TFLite Models, ML Models, OCR, Android JNI, GitHub. </br>
+<b><br>Technology/Tool:</b>          Android 9.0 to Android 10.0, java, C++, Android Studio, TFLite Models, ML & CNN Models, OCR, Android JNI, GitHub. </br>
 <b><br>Description: </br></b>
     <br> This app supports from Samsung S22 devices with the support of Gallery app. 
 Main aim of this project is to recognize the text on images. The Image Text Extraction supports the world wide languages. Image Text recognition will give the Bounding Boxes on Images about the words, lines and blocks.</br>
